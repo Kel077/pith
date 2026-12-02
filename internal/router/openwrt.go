@@ -28,7 +28,7 @@ type OpenWrt struct {
 
 const (
 	openWrtStatusTimeout = 5 * time.Second
-	openWrtRotateTimeout = 90 * time.Second
+	openWrtRotateTimeout = 210 * time.Second
 	openWrtOutputLimit   = 16 << 10
 )
 

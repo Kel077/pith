@@ -261,7 +261,7 @@ and keeps Pith's proxy listeners active. Traffic continuity depends on the
 router's failover and individual connections.
 
 Pith checks for an active WAN lease before the rotation. It runs `--rotate`
-once per request with a 90-second SSH deadline. If the reply reports a lease
+once per request with a 210-second SSH deadline. If the reply reports a lease
 with the monitored WAN still offline, Pith checks its status for up to ten more
 seconds before retesting the Mac's exit. A lost SSH reply can follow a change
 that already happened. The next status read and public probe can report the
